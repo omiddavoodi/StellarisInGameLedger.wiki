@@ -16,4 +16,4 @@
 
 [Download Link](https://github.com/omiddavoodi/StellarisInGameLedger/raw/master/release/StellarisInGameLedger-v0.1.zip)
 
-[Mirror]((spahbod.persiangig.com/stellarisledgerreleases/StellarisInGameLedger-v0.1.zip))
+[Mirror](http://spahbod.persiangig.com/stellarisledgerreleases/StellarisInGameLedger-v0.1.zip)
