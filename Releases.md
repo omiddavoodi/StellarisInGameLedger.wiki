@@ -4,7 +4,7 @@
 
 [Download Link](https://github.com/omiddavoodi/StellarisInGameLedger/raw/master/release/StellarisInGameLedger-v0.4.zip)
 
-***v0.3 (Latest release):***
+***v0.3:***
 
 [Download Link](https://github.com/omiddavoodi/StellarisInGameLedger/raw/master/release/StellarisInGameLedger-v0.3.zip)
 
